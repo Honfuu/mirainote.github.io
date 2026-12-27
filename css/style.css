@@ -1096,7 +1096,7 @@ body {
 .page-header {
     background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
     color: white;
-    padding: var(--spacing-xxl) 0;
+    padding: var(--spacing-2xl) 0;
     text-align: center;
 }
 
@@ -1114,7 +1114,7 @@ body {
 }
 
 .services-list {
-    padding: var(--spacing-xxl) 0;
+    padding: var(--spacing-2xl) 0;
 }
 
 .service-item {
@@ -1313,7 +1313,7 @@ body {
 }
 
 .pricing-table {
-    padding: var(--spacing-xxl) 0;
+    padding: var(--spacing-2xl) 0;
 }
 
 /* ===================================
@@ -1567,7 +1567,7 @@ body {
 
 .pricing-notes {
     background: var(--bg-light);
-    padding: var(--spacing-xxl) 0;
+    padding: var(--spacing-2xl) 0;
 }
 
 .pricing-notes h2 {
